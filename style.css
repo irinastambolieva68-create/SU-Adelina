@@ -1,0 +1,132 @@
+/* 1. Общи настройки */
+body {
+    background-color: #e3f2fd; /* Много приятен светлосин фон за целия сайт */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Навигация */
+header.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 3px solid #0d6efd; /* Син акцент под менюто */
+}
+
+.navbar-nav .nav-link {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50 !important;
+    padding: 10px 15px !important;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #0d6efd !important;
+    transform: translateY(-2px);
+}
+
+/* 3. Карти (Специалности и Контакти) */
+.card-custom {
+    background-color: #ffffff !important; /* Бял фон, за да изпъкне върху синьото */
+    border: none !important;
+    border-radius: 15px !important;
+    box-shadow: 0 10px 25px rgba(0, 75, 160, 0.15) !important; /* Синееща сянка */
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+    overflow: hidden;
+}
+
+.card-custom:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 75, 160, 0.25) !important;
+}
+
+.card-title {
+    color: #0d6efd;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* 4. Таблица (Балообразуване) - ИЗЦЯЛО СИНЯ */
+.table-custom {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 75, 160, 0.2);
+}
+
+/* Премахваме черния цвят от заглавието на таблицата */
+.table-custom thead.table-dark, 
+.table-custom thead {
+    background-color: #0d6efd !important; /* Наситено синьо */
+}
+
+.table-custom thead th {
+    background-color: #0d6efd !important;
+    color: #ffffff !important;
+    border: none;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.table-custom tbody tr:hover {
+    background-color: #f0f7ff !important; /* Светло син ефект при минаване с мишката */
+}
+
+/* Стил за редовете с "Първа/Втора сесия" */
+.table-secondary {
+    background-color: #cfe2ff !important;
+    color: #084298 !important;
+}
+
+/* 5. Забележки и малки блокове */
+.table-notes {
+    background-color: #ffffff;
+    border-left: 5px solid #0d6efd; /* Син акцент отстрани */
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* 6. Формуляр за контакти */
+.form-control {
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    transform: scale(1.02);
+}
+
+/* 7. Футер */
+footer {
+    background-color: #ffffff;
+    color: #555;
+    padding: 20px 0;
+    text-align: center;
+    font-weight: 500;
+    border-top: 2px solid #0d6efd;
+    margin-top: 50px;
+}
+
+/* Специално за началната страница (Hero секцията) */
+.vh-100 {
+    border-bottom: 5px solid #0d6efd;
+}

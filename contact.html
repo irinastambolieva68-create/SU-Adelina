@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="icon" href="snimki/logo1.png" type="image/png">
+
+    <title>Контакти</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm px-0"
+    >
+      <div class="container-fluid">
+        <!-- Ляво: Две снимки плътно вляво -->
+        <div class="d-flex align-items-center">
+          <img
+            src="snimki/logo.png"
+            class="me-2"
+            style="height: 120px"
+            alt="Logo 1"
+          />
+
+          <img src="snimki/logotx.png"  alt="Logo 2" />
+        </div>
+
+        <!-- Дясно: Линкове -->
+        <div class="collapse navbar-collapse justify-content-end">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Начало</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="specialities.html">Специалности</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="scoring.html">Балообразуване</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Контакти</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+<div class="container my-5">
+
+    <div class="row g-4">
+
+        <!-- ПЪРВА СЕКЦИЯ - КОНТАКТИ -->
+        <div class="col-12 col-lg-6">
+            <div class="card card-custom shadow-sm h-100">
+                <div class="card-body">
+                    <h2 class="card-title mb-4 text-center">Контакти</h2>
+
+                    <p class="mb-2"><strong>Адрес:</strong></p>
+                    <p>София 1164,<br>
+                    бул. Джеймс Баучър 5<br>
+                    Софийски университет<br>
+                    Факултет по математика и информатика</p>
+
+                    <p class="mb-2"><strong>Телефон:</strong> +359 2 8161 000</p>
+                    <p class="mb-4"><strong>Имейл:</strong> info@fmi.uni-sofia.bg</p>
+
+                    <div class="ratio ratio-16x9">
+                        <iframe 
+                            src="https://www.google.com/maps?q=София+1164,+бул.+Джеймс+Баучър+5,+Софийски+университет+ФМИ&output=embed"
+                            allowfullscreen=""
+                            loading="lazy">
+                        </iframe>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ВТОРА СЕКЦИЯ - ФОРМУЛЯР -->
+        <div class="col-12 col-lg-6">
+            <div class="card card-custom shadow-sm h-100">
+                <div class="card-body">
+                    <h2 class="card-title mb-4 text-center">Изпратете запитване</h2>
+
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label"><strong>Две имена</strong></label>
+                            <input type="text" class="form-control" placeholder="Въведете вашите две имена">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label"><strong>Имейл</strong></label>
+                            <input type="tel" class="form-control" placeholder="Въведете вашия имейл">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label"><strong>Въпрос</label></strong>
+                            <textarea class="form-control" rows="4" placeholder="Напишете вашия въпрос"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            Изпрати
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<footer>Изготвено от Аделина Кънева © 2026</footer>
+
+</body>
+</html>
